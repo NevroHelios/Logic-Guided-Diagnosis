@@ -1,0 +1,16 @@
+[project]
+name = "dwm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "mlxtend>=0.24.0",
+    "pandas>=3.0.0",
+    "pytorch-lightning>=2.6.1",
+    "scikit-learn>=1.8.0",
+    "shap>=0.49.1",
+    "torch>=2.10.0",
+    "torchmetrics>=1.8.2",
+]
